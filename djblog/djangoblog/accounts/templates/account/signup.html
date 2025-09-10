@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>sign up</h1>
+<form class="site-form" method="post" action="{% url 'accounts:signup' %}">
+    {{form}}
+    {% csrf_token %}
+    <input type="submit" value="signup">
+</form>
+{% endblock content %}
